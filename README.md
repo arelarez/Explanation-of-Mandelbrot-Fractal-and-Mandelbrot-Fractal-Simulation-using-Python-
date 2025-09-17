@@ -3,8 +3,8 @@ The Mandelbrot set is the set of complex numbers that are used as non-diverging 
 
 # Present
 
-## Coder
-**lotu$flower** (arelarez)
+### Coder
+[**lotu$flower** (arelarez)](https://github.com/arelarez)
 
 # What is Mandelbrot Fractal? 
 
