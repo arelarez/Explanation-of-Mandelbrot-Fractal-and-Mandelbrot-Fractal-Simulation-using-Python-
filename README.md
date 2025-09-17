@@ -29,7 +29,8 @@ This set is renowned for its stunning visual beauty and demonstrates how profoun
 ## Role in Fractal Geometry
 Discovered by **[Benoit Mandelbrot](https://share.google/r9yhIXqGjoCEg8PNK) in 1975**, this set became one of the most iconic examples of fractal geometry and popularized the term "fractal" to describe mathematical objects and self-similar
 
-## Complexity Symbol:The Mandelbrot set is often seen as a symbol of how profound complexity can emerge from the simplest rules, **providing insight into the nature of chaos and complexity in mathematics and the universe**.
+## Complexity Symbol:
+The Mandelbrot set is often seen as a symbol of how profound complexity can emerge from the simplest rules, **providing insight into the nature of chaos and complexity in mathematics and the universe**.
 
 # Python/Syntax for Fractal Mandelbrot Simulation 
 
